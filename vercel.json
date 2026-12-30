@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/code/:id","destination":"/api/share?id=:id"},{"source":"/raw/:id","destination":"/api/share?id=:id&raw=1"}]}
